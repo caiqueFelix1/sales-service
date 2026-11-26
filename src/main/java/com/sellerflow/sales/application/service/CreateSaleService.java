@@ -3,10 +3,12 @@ package com.sellerflow.sales.application.service;
 import com.sellerflow.sales.application.port.in.CreateSaleUseCase;
 import com.sellerflow.sales.application.port.out.SaleRepositoryPort;
 import com.sellerflow.sales.domain.Sale;
+import org.springframework.stereotype.Service;
 
 import java.math.BigDecimal;
 import java.util.UUID;
 
+@Service
 public class CreateSaleService implements CreateSaleUseCase{
 
     private final SaleRepositoryPort saleRepositoryPort;
